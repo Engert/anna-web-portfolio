@@ -3,8 +3,10 @@ import { NextResponse } from "next/server";
 export function proxy(request) {
   const auth = request.cookies.get("admin_auth")?.value;
 
-  // Logged in: let the request through
-  if (auth === process.env.ADMIN_PASSWORD) {
+  // Logged in: let the request through.
+  // The first condition blocks everyone if ADMIN_PASSWORD is missing,
+  // instead of letting everyone in (undefined === undefined is true).
+  if (process.env.ADMIN_PASSWORD && auth === process.env.ADMIN_PASSWORD) {
     return NextResponse.next();
   }
 
@@ -21,8 +23,9 @@ export function proxy(request) {
 // Paths that require login. Everything else (gallery, CV, the login page itself) stays public.
 // "/admin/:path*" covers /admin and anything below it, such as /admin/news later.
 export const config = {
-  matcher: [
+    matcher: [
     "/admin/:path*",
+    "/api/admin/:path*",
     "/api/upload",
     "/api/upload-detail",
     "/api/delete",

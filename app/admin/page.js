@@ -184,7 +184,9 @@ export default function AdminPage() {
         ← Back to gallery
       </Link>
       <h1 className="text-3xl font-bold text-gray-600 mb-8">Admin</h1>
-
+      <Link href="/admin/news" className="text-gray-500 underline hover:text-gray-700 text-sm mb-8 inline-block">
+       Edit news (Aktuellt) →
+      </Link>
       {/* Upload section */}
       <div className="flex flex-col gap-4 mb-12">
         <h2 className="text-xl font-semibold text-gray-500">Upload New Image</h2>
