@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import Gallery from "@/app/components/Gallery";
+export const dynamic = "force-dynamic";
 
 export default async function SideProjectsPage() {
   // Same as the gallery page, but filtered to side-projects

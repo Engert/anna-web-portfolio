@@ -1,6 +1,7 @@
 import Link from "next/link"; // Next.js navigation component (switches pages without a full reload)
 import { supabase } from "@/lib/supabase";
 import Gallery from "@/app/components/Gallery";
+export const dynamic = "force-dynamic";
 
 export default async function GalleryPage() {
   // Fetch main images, with their detail images attached to each one

@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 // ---------- CONTENT: edit everything in this block ----------
-const portrait = "/about/portrait.jpg"; // set to null to hide the portrait
+const portrait = "/cv/portrait.jpg"; // set to null to hide the portrait
 
 // Each string becomes its own paragraph
 const bio = [
@@ -67,7 +67,7 @@ const cv = [
 ];
 // ---------- END OF CONTENT ----------
 
-export default function AboutPage() {
+export default function CvPage() {
   return (
     <main className="min-h-screen p-8">
       <Link href="/" className="text-gray-400 hover:text-gray-600 text-sm">
@@ -76,7 +76,7 @@ export default function AboutPage() {
 
       {/* max-w-3xl keeps lines at a comfortable reading length */}
       <div className="max-w-3xl mx-auto mt-6">
-        <h1 className="text-4xl font-bold text-gray-600 mb-10 text-center">About</h1>
+        <h1 className="text-4xl font-bold text-gray-600 mb-10 text-center">CV</h1>
 
         {/* Bio, with optional portrait beside it from tablet width up */}
         <div className="flex flex-col md:flex-row gap-10 items-start">

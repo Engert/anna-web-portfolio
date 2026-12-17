@@ -8,7 +8,8 @@ const contact = {
   email: "anna@example.com",
   instagram: "annakarlssonart", // handle without the @, or null to hide
 };
-const image = "/contact/contact.jpg"; // file in public/contact/, or null for no image
+//const image = "/contact/contact.jpg"; // file in public/contact/, or null for no image
+const image = null;
 // ---------- END OF CONTENT ----------
 
 export default function ContactPage() {
@@ -34,7 +35,7 @@ export default function ContactPage() {
             <a href={`mailto:${contact.email}`} className="mt-4 underline hover:text-gray-400">{contact.email}</a>
 
             {/* target="_blank" opens Instagram in a new tab.
-                rel="noopener noreferrer" stops that new tab from accessing this page —
+                rel="noopener noreferrer" stops that new tab from accessing this page,
                 a standard security precaution for links that open new tabs. */}
             {contact.instagram && (
               <a href={`https://instagram.com/${contact.instagram}`} target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-400">@{contact.instagram}</a>
@@ -43,7 +44,7 @@ export default function ContactPage() {
 
           {/* Optional image, hidden entirely if image is null */}
           {image && (
-            <img src={image} alt="" className="w-full md:w-1/2 rounded-lg object-cover" />
+            <img src={image} alt="" className="w-full md:w-1/2 object-cover" />
           )}
         </div>
       </div>

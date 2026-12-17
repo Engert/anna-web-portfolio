@@ -3,7 +3,7 @@ import Link from "next/link";
 // One entry per tile. To change a tile's image or label, edit it here.
 const sections = [
   { href: "/gallery", label: "Gallery", image: "/front/gallery.png" },
-  { href: "/about", label: "About", image: "/front/about.png" },
+  { href: "/cv", label: "CV", image: "/front/cv.png" },
   { href: "/side-projects", label: "Side projects", image: "/front/side-projects.png" },
   { href: "/contact", label: "Contact", image: "/front/contact.png" },
 ];
